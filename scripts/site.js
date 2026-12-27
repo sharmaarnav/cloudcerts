@@ -45,6 +45,20 @@ module.exports = {
   pathTitle: 'Cloud certification paths by role',
   pathDescription: 'Suggested exam order for cloud architects, administrators, developers, DevOps, security, data and AI roles on Azure, AWS and Google Cloud, using current exams.',
   pathIntro: 'Suggested orders for Azure, AWS and Google Cloud, using only exams you can still book.',
+  // Boxes in the diagrams get darker with the level
+  levelShade: { l1: ['foundational', 'business'], l2: ['associate'], l3: ['professional', 'specialty'], l4: ['expert'] },
+  start: {
+    title: 'Where should I start?',
+    ask: 'Which cloud does your employer use, or want?',
+    arms: [
+      { when: 'Azure', steps: ['az-900', 'az-104', { t: 'Pick a role', s: 'Architect, security, data or AI', c: 'key', href: 'pathway.html#azure-architect' }] },
+      { when: 'AWS', steps: ['clf-c02', 'saa-c03', { t: 'Pick a role', s: 'Architect, DevOps, security or AI', c: 'key', href: 'pathway.html#aws-architect' }] },
+      { when: 'Google Cloud', steps: ['gcp-cdl', 'gcp-ace', { t: 'Pick a role', s: 'Architect, security or data', c: 'key', href: 'pathway.html#gcp-architect' }] },
+      { when: 'My job is not technical', steps: [{ t: 'Take one basics exam', s: 'For the cloud you use' }, { t: 'Business path', s: 'Then add an AI exam', c: 'key', href: 'pathway.html#business' }] },
+    ],
+    note: 'The first exam in each column needs no experience. Skip it if you already work with that cloud. For AI or data work, go straight to that path.',
+  },
+  roadNote: 'Each row is one job. Read it from left to right.',
   paths: [
     { id: 'azure-architect', name: 'Azure solutions architect', domains: ['architect'], intro: 'The usual Azure route from basics to design.', steps: [['az-900', 'Optional if you already use Azure.'], ['az-104', 'Hands-on administration. Microsoft requires it for the expert certification.'], ['az-305', 'The design exam.']] },
     { id: 'azure-administrator', name: 'Azure administrator', domains: ['admin', 'infrastructure'], intro: 'For people who run Azure day to day.', steps: [['az-900', 'Optional if you already use Azure.'], ['az-104', 'The core exam for this role.'], ['az-700', 'Networking in depth.'], ['az-802', 'Windows Server, on-premises and hybrid.']] },
@@ -58,7 +72,7 @@ module.exports = {
     { id: 'gcp-architect', name: 'Google Cloud architect', domains: ['architect'], intro: 'From basics to design on Google Cloud.', steps: [['gcp-cdl', 'Optional if you already use Google Cloud.'], ['gcp-ace', 'Hands-on associate exam.'], ['gcp-pca', 'The professional design exam.'], ['gcp-paa', 'Designing with AI agents.']] },
     { id: 'gcp-security', name: 'Google Cloud security', domains: ['security'], intro: 'For security engineers and SOC staff on Google Cloud.', steps: [['gcp-ace', 'Hands-on associate exam.'], ['gcp-pcse', 'Securing Google Cloud.'], ['gcp-psoe', 'Running security operations.']] },
     { id: 'gcp-data', name: 'Google Cloud data and ML', domains: ['data'], intro: 'For data and machine learning work.', steps: [['gcp-adp', 'Associate level data work.'], ['gcp-pde', 'Data engineering.'], ['gcp-pmle', 'Machine learning engineering.']] },
-    { id: 'business', name: 'Business and management roles', domains: ['business'], intro: 'Pick the provider your organization uses.', steps: [['az-900', 'Azure basics.'], ['clf-c02', 'AWS basics.'], ['gcp-gail', 'Generative AI for leaders, from Google Cloud.'], ['aib-c01', 'AI strategy, from AWS. In beta.']] },
+    { id: 'business', name: 'Business and management roles', domains: ['business'], intro: 'Pick the provider your organization uses.', either: { 'az-900': 'If you use Azure', 'clf-c02': 'If you use AWS', 'gcp-gail': 'AI, from Google Cloud', 'aib-c01': 'AI, from AWS' }, steps: [['az-900', 'Azure basics.'], ['clf-c02', 'AWS basics.'], ['gcp-gail', 'Generative AI for leaders, from Google Cloud.'], ['aib-c01', 'AI strategy, from AWS. In beta.']] },
   ],
   about: (s) => `<p class="lede">A reference list of Azure, Microsoft, AWS and Google Cloud certifications. It is free and needs no account.</p>
 <h2>What is in the list</h2><p>${s.live} certifications you can take now, and ${s.retired} retired ones that still show up in job ads and study plans.</p>

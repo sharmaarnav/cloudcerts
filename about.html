@@ -1,128 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — CloudCerts</title>
-  <meta name="description" content="Learn what CloudCerts is, how to use it, and answers to frequently asked questions about cloud certifications." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="css/styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About CloudCerts: how the data is checked</title>
+<meta name="description" content="Who runs CloudCerts, where the exam details come from, what &quot;checked&quot; means, and how to report a mistake.">
+<link rel="canonical" href="https://cloudcerts.arnav.au/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CloudCerts">
+<meta property="og:title" content="About CloudCerts: how the data is checked">
+<meta property="og:description" content="Who runs CloudCerts, where the exam details come from, what &quot;checked&quot; means, and how to report a mistake.">
+<meta property="og:url" content="https://cloudcerts.arnav.au/about.html">
+<meta property="og:image" content="https://cloudcerts.arnav.au/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AboutPage","name":"About CloudCerts","url":"https://cloudcerts.arnav.au/about.html","author":{"@type":"Person","name":"Arnav Sharma","url":"https://arnav.au/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"CloudCerts","item":"https://cloudcerts.arnav.au/"},{"@type":"ListItem","position":2,"name":"About","item":"https://cloudcerts.arnav.au/about.html"}]}]}</script>
 </head>
 <body>
-  <nav class="nav">
-    <div class="container nav-inner">
-      <a class="logo" href="index.html"><span class="logo-mark"><i class="fa-solid fa-cloud"></i></span> CloudCerts</a>
-      <div class="nav-links" id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="explore.html">Explore</a>
-        <a href="pathway.html">Pathway</a>
-        <a href="about.html">About</a>
-        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
-      </div>
-      <button class="nav-burger" id="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
-
-  <main>
-    <section>
-      <div class="container prose">
-        <div class="section-head">
-          <h2>About <span class="gradient-text">CloudCerts</span></h2>
-          <p>Your compass for navigating cloud certifications.</p>
-        </div>
-        <p>CloudCerts is a free, vendor-neutral guide that helps you find the right cloud certification path across Microsoft Azure, Amazon Web Services, and Google Cloud. Instead of guessing where to begin, you tell us your experience and career focus, and we map a clear, ordered roadmap from foundational to expert credentials.</p>
-        <p>Every certification in the catalog includes the skills tested, prerequisites, exam details, real-world job roles, and what to study next — all in one place. Your progress is saved right in your browser, so you can plan, track, and complete your journey at your own pace.</p>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-head"><h2>How to Use CloudCerts</h2></div>
-        <div class="steps-guide">
-          <div class="guide-card glass">
-            <div class="num">01</div>
-            <h3>Pick your starting point</h3>
-            <p>On the homepage, select your experience level, focus area, and preferred provider to get an instant recommendation.</p>
-          </div>
-          <div class="guide-card glass">
-            <div class="num">02</div>
-            <h3>Build your pathway</h3>
-            <p>Head to the Pathway page for an interactive roadmap. Click any node to see details and mark it Planned, In Progress, or Completed.</p>
-          </div>
-          <div class="guide-card glass">
-            <div class="num">03</div>
-            <h3>Explore the details</h3>
-            <p>Open any certification to dig into skills, exam format, costs, and the career roles it unlocks.</p>
-          </div>
-          <div class="guide-card glass">
-            <div class="num">04</div>
-            <h3>Track and conquer</h3>
-            <p>Your progress is saved locally. Come back anytime to update your status and plan your next certification.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container prose">
-        <div class="section-head"><h2>Frequently Asked Questions</h2></div>
-
-        <div class="faq-item glass">
-          <button class="faq-q">Which cloud certification should I start with? <i class="fa-solid fa-chevron-down"></i></button>
-          <div class="faq-a"><p>For most people, a foundational certification like AZ-900 (Azure), CLF-C02 (AWS), or the Google Cloud Digital Leader is the ideal starting point. They require no prior experience and build the vocabulary you'll need for associate-level certs.</p></div>
-        </div>
-
-        <div class="faq-item glass">
-          <button class="faq-q">Do I need prior IT experience? <i class="fa-solid fa-chevron-down"></i></button>
-          <div class="faq-a"><p>No. Foundational certifications are designed for beginners. As you move toward associate, professional, and expert levels, hands-on experience becomes increasingly important — our pathways account for this automatically.</p></div>
-        </div>
-
-        <div class="faq-item glass">
-          <button class="faq-q">Should I focus on one provider or learn all three? <i class="fa-solid fa-chevron-down"></i></button>
-          <div class="faq-a"><p>Start by going deep on one provider that matches your job market or employer. Multi-cloud skills are valuable later, especially for architects and senior engineers. Use the "All Providers" option to compare equivalent paths.</p></div>
-        </div>
-
-        <div class="faq-item glass">
-          <button class="faq-q">How is my progress saved? <i class="fa-solid fa-chevron-down"></i></button>
-          <div class="faq-a"><p>Progress is stored in your browser's local storage — no account required. It stays on your device, so clearing your browser data will reset it.</p></div>
-        </div>
-
-        <div class="faq-item glass">
-          <button class="faq-q">Are exam costs and details exact? <i class="fa-solid fa-chevron-down"></i></button>
-          <div class="faq-a"><p>We aim to reflect typical published values, but providers update pricing, exam formats, and passing scores periodically. Always confirm the latest details on the official provider site before booking an exam.</p></div>
-        </div>
-
-        <div class="faq-item glass">
-          <button class="faq-q">Is CloudCerts affiliated with Microsoft, AWS, or Google? <i class="fa-solid fa-chevron-down"></i></button>
-          <div class="faq-a"><p>No. CloudCerts is an independent, vendor-neutral resource. All product and certification names are trademarks of their respective owners.</p></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div><strong>CloudCerts</strong> — your cloud certification compass.</div>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="explore.html">Explore</a>
-        <a href="pathway.html">Pathway</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/data.js"></script>
-  <script src="js/pathway.js"></script>
-  <script src="js/app.js"></script>
-  <script>
-    document.querySelectorAll(".faq-q").forEach(function (q) {
-      q.addEventListener("click", function () {
-        q.parentElement.classList.toggle("open");
-      });
-    });
-  </script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="./">CloudCerts <small>by Arnav Sharma</small></a>
+<nav class="site-nav" aria-label="Main"><a href="explore.html">All certifications</a><a href="pathway.html">Paths by role</a><a href="changes.html">Retired and replaced</a><a href="about.html" aria-current="page">About</a></nav>
+<button class="theme-btn" type="button" hidden>Dark mode</button>
+</div></header>
+<main id="main"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">CloudCerts</a> / About</nav>
+<div class="read"><h1>About CloudCerts</h1><p class="lede">A reference list of Azure, Microsoft, AWS and Google Cloud certifications. It is free and needs no account.</p>
+<h2>What is in the list</h2><p>54 certifications you can take now, and 29 retired ones that still show up in job ads and study plans.</p>
+<h2>What "checked" means</h2><p>Every page was compared with what Microsoft, AWS or Google publishes in December 2026: whether the exam is live, its code, price and, where they publish them, the topics and their weights. Google does not publish topic weights on its certification pages or pass marks, so those are left out.</p>
+<h2>Things to keep in mind</h2><ul><li>Prices are US list prices, before tax. They differ by country.</li><li>Suggested paths are this site's opinion, not a provider rule.</li><li>There are no affiliate links or paid listings.</li></ul>
+<h2>Who runs it</h2><p><a href="https://arnav.au/aboutme/">Arnav Sharma</a>, a cybersecurity architect who writes about cloud, identity and AI security at <a href="https://arnav.au/">arnav.au</a>. If something is wrong or out of date, use the <a href="https://arnav.au/contact/">contact page</a>.</p></div>
+</div></main>
+<footer class="site-foot"><div class="wrap foot-grid">
+<div><p><a href="https://arnav.au/">Arnav Sharma</a> runs CloudCerts. It is independent of Microsoft, AWS and Google. Names and trademarks belong to their owners.</p><p>Exam details change, so confirm them with the provider before you pay.</p></div>
+<div><h2>More tools from arnav.au</h2><ul><li><a href="https://cybercerts.arnav.au/">CyberCerts</a>: cybersecurity certifications</li><li><a href="https://aisecrisks.arnav.au/">AI Security Risks</a>: AI risk register mapped to frameworks</li><li><a href="https://aisecurity.arnav.au/">AI Security Layers</a>: securing the AI stack, layer by layer</li><li><a href="https://learnai.arnav.au/">Learn AI</a>: AI explained, with a glossary</li><li><a href="https://secframe.arnav.au/">SecFrame</a>: security framework explorer</li><li><a href="https://secpolicy.arnav.au/">SecPolicy</a>: security policy templates</li><li><a href="https://secposture.arnav.au/">SecPosture</a>: security posture self-assessment</li></ul></div>
+</div></footer>
 </body>
 </html>

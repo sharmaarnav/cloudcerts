@@ -1,141 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CloudCerts — Find Your Cloud Certification Path</title>
-  <meta name="description" content="Discover personalized certification pathways for Microsoft Azure, AWS, and Google Cloud based on your experience and goals." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="css/styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CloudCerts: Azure, AWS and Google Cloud certifications compared</title>
+<meta name="description" content="Compare Azure, AWS and Google Cloud certifications by level, price and role. See which exams retired in 2026, what replaced them, and a suggested order.">
+<link rel="canonical" href="https://cloudcerts.arnav.au/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CloudCerts">
+<meta property="og:title" content="CloudCerts: Azure, AWS and Google Cloud certifications compared">
+<meta property="og:description" content="Compare Azure, AWS and Google Cloud certifications by level, price and role. See which exams retired in 2026, what replaced them, and a suggested order.">
+<meta property="og:url" content="https://cloudcerts.arnav.au/">
+<meta property="og:image" content="https://cloudcerts.arnav.au/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"CloudCerts","url":"https://cloudcerts.arnav.au/","description":"Compare Azure, AWS and Google Cloud certifications by level, price and role. See which exams retired in 2026, what replaced them, and a suggested order.","author":{"@type":"Person","name":"Arnav Sharma","url":"https://arnav.au/"},"publisher":{"@type":"Person","name":"Arnav Sharma","url":"https://arnav.au/"}}]}</script>
 </head>
 <body>
-  <nav class="nav">
-    <div class="container nav-inner">
-      <a class="logo" href="index.html"><span class="logo-mark"><i class="fa-solid fa-cloud"></i></span> CloudCerts</a>
-      <div class="nav-links" id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="explore.html">Explore</a>
-        <a href="pathway.html">Pathway</a>
-        <a href="about.html">About</a>
-        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
-      </div>
-      <button class="nav-burger" id="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
-
-  <main id="home-app">
-    <!-- HERO -->
-    <header class="hero">
-      <div class="particles">
-        <span class="particle"></span><span class="particle"></span><span class="particle"></span>
-        <span class="particle"></span><span class="particle"></span><span class="particle"></span>
-      </div>
-      <div class="container">
-        <h1>Find Your <span class="gradient-text">Cloud Certification</span> Path</h1>
-        <p>Personalized roadmaps across Microsoft Azure, AWS, and Google Cloud — tailored to your experience, role, and goals.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary btn-lg" href="#start"><i class="fa-solid fa-compass"></i> Get Started</a>
-          <a class="btn btn-lg" href="explore.html"><i class="fa-solid fa-grip"></i> Browse Certs</a>
-        </div>
-      </div>
-    </header>
-
-    <!-- PROVIDERS -->
-    <section>
-      <div class="container">
-        <div class="section-head">
-          <h2>Three Clouds, One Roadmap</h2>
-          <p>Explore certifications from the leading cloud providers.</p>
-        </div>
-        <div class="grid-3" id="provider-stats"></div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE SELECTOR -->
-    <section id="start">
-      <div class="container">
-        <div class="section-head">
-          <h2>Where do you start?</h2>
-          <p>Tell us about yourself and we'll recommend your ideal starting point.</p>
-        </div>
-
-        <div class="selector-block">
-          <label>1. Your experience level</label>
-          <div class="choice-grid">
-            <button class="choice" data-home-exp="student"><i class="fa-solid fa-graduation-cap"></i> Student / No Experience</button>
-            <button class="choice" data-home-exp="junior"><i class="fa-solid fa-seedling"></i> 1-2 Years IT</button>
-            <button class="choice" data-home-exp="mid"><i class="fa-solid fa-chart-line"></i> 3-5 Years IT</button>
-            <button class="choice" data-home-exp="senior"><i class="fa-solid fa-user-tie"></i> 5+ Years IT</button>
-            <button class="choice" data-home-exp="cloud-pro"><i class="fa-solid fa-cloud"></i> Cloud Professional</button>
-          </div>
-        </div>
-
-        <div class="selector-block">
-          <label>2. Your focus area</label>
-          <div class="choice-grid">
-            <button class="choice" data-home-domain="developer"><i class="fa-solid fa-code"></i> Developer</button>
-            <button class="choice" data-home-domain="devops"><i class="fa-solid fa-infinity"></i> DevOps / SRE</button>
-            <button class="choice" data-home-domain="data"><i class="fa-solid fa-database"></i> Data / ML</button>
-            <button class="choice" data-home-domain="security"><i class="fa-solid fa-shield-halved"></i> Security</button>
-            <button class="choice" data-home-domain="architect"><i class="fa-solid fa-sitemap"></i> Architecture</button>
-            <button class="choice" data-home-domain="admin"><i class="fa-solid fa-server"></i> IT Admin</button>
-            <button class="choice" data-home-domain="business"><i class="fa-solid fa-briefcase"></i> Business / Management</button>
-          </div>
-        </div>
-
-        <div class="selector-block">
-          <label>3. Preferred provider <span class="muted">(optional)</span></label>
-          <div class="choice-grid">
-            <button class="choice selected" data-home-provider="all"><i class="fa-solid fa-layer-group"></i> All Providers</button>
-            <button class="choice" data-home-provider="azure"><i class="fa-brands fa-microsoft"></i> Azure</button>
-            <button class="choice" data-home-provider="aws"><i class="fa-brands fa-aws"></i> AWS</button>
-            <button class="choice" data-home-provider="gcp"><i class="fa-brands fa-google"></i> Google Cloud</button>
-          </div>
-        </div>
-
-        <div id="home-recommendation"></div>
-      </div>
-    </section>
-
-    <!-- FEATURED PATHS -->
-    <section>
-      <div class="container">
-        <div class="section-head">
-          <h2>Featured Pathways</h2>
-          <p>Popular journeys curated by role and provider.</p>
-        </div>
-        <div class="grid-4" id="featured-paths"></div>
-      </div>
-    </section>
-
-    <!-- STATS -->
-    <section>
-      <div class="container">
-        <div class="section-head">
-          <h2>By the Numbers</h2>
-          <p>A complete catalog across the big three clouds.</p>
-        </div>
-        <div class="stats-row" id="total-stats"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div><strong>CloudCerts</strong> — your cloud certification compass.</div>
-      <div class="footer-links">
-        <a href="explore.html">Explore</a>
-        <a href="pathway.html">Pathway</a>
-        <a href="about.html">About</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/data.js"></script>
-  <script src="js/pathway.js"></script>
-  <script src="js/app.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="./">CloudCerts <small>by Arnav Sharma</small></a>
+<nav class="site-nav" aria-label="Main"><a href="explore.html">All certifications</a><a href="pathway.html">Paths by role</a><a href="changes.html">Retired and replaced</a><a href="about.html">About</a></nav>
+<button class="theme-btn" type="button" hidden>Dark mode</button>
+</div></header>
+<main id="main"><div class="wrap">
+<h1>Azure, AWS and Google Cloud certifications, compared</h1>
+<p class="lede">54 exams you can book now, with prices, topics and requirements. More than 20 others have retired, many of them in 2026, so the list also shows what replaced them.</p>
+<form class="search" action="explore.html" role="search"><input type="search" name="q" aria-label="Search certifications" placeholder="Try AZ-104, security or data"><button class="btn">Search</button></form>
+<div class="two"><div>
+<h2>Paths by role</h2>
+<div class="table-scroll"><table class="stack"><thead><tr><th scope="col">Goal</th><th scope="col">Suggested order</th></tr></thead><tbody><tr><th scope="row"><a href="pathway.html#azure-architect">Azure solutions architect</a></th><td><a href="cert/az-900.html">AZ-900</a>, <a href="cert/az-104.html">AZ-104</a>, <a href="cert/az-305.html">AZ-305</a></td></tr><tr><th scope="row"><a href="pathway.html#azure-administrator">Azure administrator</a></th><td><a href="cert/az-900.html">AZ-900</a>, <a href="cert/az-104.html">AZ-104</a>, <a href="cert/az-700.html">AZ-700</a>, <a href="cert/az-802.html">AZ-802</a></td></tr><tr><th scope="row"><a href="pathway.html#azure-ai-developer">Azure AI and app developer</a></th><td><a href="cert/ai-901.html">AI-901</a>, <a href="cert/ai-200.html">AI-200</a>, <a href="cert/ai-103.html">AI-103</a>, <a href="cert/ai-300.html">AI-300</a></td></tr><tr><th scope="row"><a href="pathway.html#azure-security">Azure security engineer</a></th><td><a href="cert/sc-900.html">SC-900</a>, <a href="cert/sc-500.html">SC-500</a>, <a href="cert/sc-300.html">SC-300</a>, <a href="cert/sc-100.html">SC-100</a></td></tr><tr><th scope="row"><a href="pathway.html#azure-data">Microsoft data engineer</a></th><td><a href="cert/dp-900.html">DP-900</a>, <a href="cert/dp-700.html">DP-700</a>, <a href="cert/dp-300.html">DP-300</a></td></tr><tr><th scope="row"><a href="pathway.html#aws-architect">AWS solutions architect</a></th><td><a href="cert/clf-c02.html">CLF-C02</a>, <a href="cert/saa-c03.html">SAA-C03</a>, <a href="cert/sap-c03.html">SAP-C03</a></td></tr><tr><th scope="row"><a href="pathway.html#aws-devops">AWS developer and DevOps engineer</a></th><td><a href="cert/clf-c02.html">CLF-C02</a>, <a href="cert/dva-c03.html">DVA-C03</a>, <a href="cert/soa-c03.html">SOA-C03</a>, <a href="cert/dop-c02.html">DOP-C02</a></td></tr><tr><th scope="row"><a href="pathway.html#aws-security">AWS security engineer</a></th><td><a href="cert/clf-c02.html">CLF-C02</a>, <a href="cert/saa-c03.html">SAA-C03</a>, <a href="cert/scs-c03.html">SCS-C03</a></td></tr><tr><th scope="row"><a href="pathway.html#aws-ai">AWS data and AI</a></th><td><a href="cert/aif-c01.html">AIF-C01</a>, <a href="cert/dea-c01.html">DEA-C01</a>, <a href="cert/mla-c01.html">MLA-C02</a>, <a href="cert/aip-c01.html">AIP-C01</a></td></tr><tr><th scope="row"><a href="pathway.html#gcp-architect">Google Cloud architect</a></th><td><a href="cert/gcp-cdl.html">CDL</a>, <a href="cert/gcp-ace.html">ACE</a>, <a href="cert/gcp-pca.html">PCA</a>, <a href="cert/gcp-paa.html">PAA</a></td></tr><tr><th scope="row"><a href="pathway.html#gcp-security">Google Cloud security</a></th><td><a href="cert/gcp-ace.html">ACE</a>, <a href="cert/gcp-pcse.html">PCSE</a>, <a href="cert/gcp-psoe.html">PSOE</a></td></tr><tr><th scope="row"><a href="pathway.html#gcp-data">Google Cloud data and ML</a></th><td><a href="cert/gcp-adp.html">ADP</a>, <a href="cert/gcp-pde.html">PDE</a>, <a href="cert/gcp-pmle.html">PMLE</a></td></tr><tr><th scope="row"><a href="pathway.html#business">Business and management roles</a></th><td><a href="cert/az-900.html">AZ-900</a>, <a href="cert/clf-c02.html">CLF-C02</a>, <a href="cert/gcp-gail.html">GAIL</a>, <a href="cert/aib-c01.html">AIB-C01</a></td></tr></tbody></table></div>
+<h2>Browse by topic</h2>
+<ul class="cols"><li><a href="topic/cloud-architect-certifications.html">Architecture</a> <span class="meta">8</span></li><li><a href="topic/cloud-administrator-certifications.html">Administration</a> <span class="meta">11</span></li><li><a href="topic/cloud-developer-certifications.html">Development</a> <span class="meta">13</span></li><li><a href="topic/devops-certifications.html">DevOps and SRE</a> <span class="meta">5</span></li><li><a href="topic/cloud-security-certifications.html">Security</a> <span class="meta">9</span></li><li><a href="topic/data-and-ai-certifications.html">Data and AI</a> <span class="meta">16</span></li><li><a href="topic/cloud-infrastructure-networking-certifications.html">Infrastructure and networking</a> <span class="meta">12</span></li><li><a href="topic/cloud-certifications-for-business-roles.html">Business roles</a> <span class="meta">10</span></li></ul>
+<h2>Browse by provider</h2>
+<ul class="cols"><li><a href="provider/azure-microsoft-certifications.html">Microsoft</a> <span class="meta">26</span></li><li><a href="provider/aws-certifications.html">AWS</a> <span class="meta">13</span></li><li><a href="provider/google-cloud-certifications.html">Google Cloud</a> <span class="meta">15</span></li></ul>
+</div>
+<aside class="side"><h2>Recent changes</h2><ul><li><a href="cert/az-400.html">AZ-400</a> retires 1 Feb 2027</li><li><a href="cert/ans-c01.html">ANS-C01</a> retires 31 Dec 2026</li><li><a href="cert/dva-c02.html">DVA-C02</a> retired 30 Nov 2026. Now <a class="nb" href="cert/dva-c03.html">DVA-C03</a></li><li><a href="cert/sap-c02.html">SAP-C02</a> retired 16 Nov 2026. Now <a class="nb" href="cert/sap-c03.html">SAP-C03</a></li><li><a href="cert/pl-400.html">PL-400</a> retired 30 Oct 2026</li><li><a href="cert/az-800.html">AZ-800</a> retired 30 Sep 2026. Now <a class="nb" href="cert/az-802.html">AZ-802</a></li><li><a href="cert/az-500.html">AZ-500</a> retired 31 Aug 2026. Now <a class="nb" href="cert/sc-500.html">SC-500</a></li><li><a href="cert/pl-200.html">PL-200</a> retired 31 Aug 2026. Now <a class="nb" href="cert/ab-410.html">AB-410</a></li></ul><p><a href="changes.html">All retired and replaced exams</a></p>
+<h2>Guides on arnav.au</h2><p>Longer articles on cloud, identity and AI security are on <a href="https://arnav.au/">arnav.au</a>. For CISSP, OSCP and other security certifications, see <a href="https://cybercerts.arnav.au/">CyberCerts</a>.</p></aside></div>
+</div></main>
+<footer class="site-foot"><div class="wrap foot-grid">
+<div><p><a href="https://arnav.au/">Arnav Sharma</a> runs CloudCerts. It is independent of Microsoft, AWS and Google. Names and trademarks belong to their owners.</p><p>Exam details change, so confirm them with the provider before you pay.</p></div>
+<div><h2>More tools from arnav.au</h2><ul><li><a href="https://cybercerts.arnav.au/">CyberCerts</a>: cybersecurity certifications</li><li><a href="https://aisecrisks.arnav.au/">AI Security Risks</a>: AI risk register mapped to frameworks</li><li><a href="https://aisecurity.arnav.au/">AI Security Layers</a>: securing the AI stack, layer by layer</li><li><a href="https://learnai.arnav.au/">Learn AI</a>: AI explained, with a glossary</li><li><a href="https://secframe.arnav.au/">SecFrame</a>: security framework explorer</li><li><a href="https://secpolicy.arnav.au/">SecPolicy</a>: security policy templates</li><li><a href="https://secposture.arnav.au/">SecPosture</a>: security posture self-assessment</li></ul></div>
+</div></footer>
 </body>
 </html>
